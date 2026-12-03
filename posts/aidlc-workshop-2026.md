@@ -4,7 +4,7 @@ date: 2026-11-22
 summary: "Notes from the AWS AI-DLC workshop on using Kiro with AI-DLC: the steps, a worked example, grilling a requirements.md, brownfield vs greenfield, choosing the ceremony, pros and cons, ideas to swap with my team before AI Skill Wars, and how a junior or a one-person team can use it without overengineering."
 tags: [events, ai, aws, kiro, workflow]
 maturity: raw-note
-lang: [en, th]
+lang: [th]
 elsewhere: [https://medium.com/@napatcholthaipanich_6231/ai-dlc-plan-approve-execute-what-i-took-from-awss-ai-driven-development-life-cycle-34888dc9d804]
 ---
 
