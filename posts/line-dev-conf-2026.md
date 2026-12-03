@@ -4,7 +4,7 @@ date: 2026-10-17
 summary: "A curated recap of LINE DEV Conf 2026 at BITEC: LINE API's next frontier, LINE MAN Wongnai's AI transformation, harnesses and skills for coding agents, and what it means for a junior developer."
 tags: [events, ai, line, agents]
 maturity: raw-note
-lang: [en, th]
+lang: [th]
 elsewhere: [https://medium.com/@napatcholthaipanich_6231/line-dev-conf-2026-what-im-taking-back-from-a-day-of-ai-talks-ef6701ac2803]
 ---
 
